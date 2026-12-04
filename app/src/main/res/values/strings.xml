@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dimmer</string>
+    <string name="a11y_summary">Darkens the screen below the minimum brightness</string>
+    <string name="a11y_description">Dimmer draws a dark layer over the whole screen to make it darker than the lowest system brightness. It needs the accessibility permission only to draw a trusted overlay: it does not read the screen, observe your actions or collect any data.</string>
+
+    <string name="tile_toggle">Dimmer</string>
+    <string name="tile_darker">Darker</string>
+    <string name="tile_brighter">Brighter</string>
+    <string name="state_off">Off</string>
+    <string name="percent" translatable="false">%1$d%%</string>
+
+    <string name="notif_channel">Dimmer controls</string>
+    <string name="notif_title_on">Dimming %1$d%%</string>
+    <string name="notif_title_off">Dimming off</string>
+    <string name="notif_text">Tap to show the slider</string>
+    <string name="action_darker">Darker +%1$d</string>
+    <string name="action_brighter">Brighter −%1$d</string>
+    <string name="action_on">On</string>
+    <string name="action_off">Off</string>
+
+    <string name="popup_title_on">Dimming %1$d%%</string>
+    <string name="popup_title_off">Dimming off (%1$d%%)</string>
+
+    <string name="service_off_title">Turn on the Dimmer service</string>
+    <string name="service_off_text">Android only lets apps draw a dark layer over everything (status bar, notification shade, navigation bar) through an accessibility service. Dimmer does not read the screen or collect any data. Open the settings, find Dimmer under Installed apps / Downloaded services and turn it on.</string>
+    <string name="open_accessibility">Open accessibility settings</string>
+    <string name="notif_permission_hint">Allow notifications to get the controls in the notification shade.</string>
+    <string name="allow_notifications">Allow notifications</string>
+
+    <string name="section_dimming">Dimming</string>
+    <string name="switch_dimming">Dim the screen</string>
+    <string name="strength">Strength: %1$d%%</string>
+    <string name="show_slider">Show the floating slider</string>
+
+    <string name="section_settings">Settings</string>
+    <string name="max_level">Maximum strength: %1$d%%</string>
+    <string name="max_level_hint">A safety cap: above ~80% the screen gets hard to read and hard to turn back.</string>
+    <string name="step">Step of the buttons and tiles: %1$d%%</string>
+    <string name="popup_timeout">Hide the slider after: %1$d s</string>
+
+    <string name="section_tiles">Quick settings tiles</string>
+    <string name="tiles_hint">Pull down the quick settings, tap Edit and add “Dimmer”, “Darker” and “Brighter”. Long-press a tile to open this screen.</string>
+    <string name="about">Dimmer %1$s · open source, MIT</string>
+</resources>

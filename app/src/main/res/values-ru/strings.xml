@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Затемнитель</string>
+    <string name="a11y_summary">Делает экран темнее минимальной яркости</string>
+    <string name="a11y_description">Затемнитель рисует тёмный слой поверх всего экрана, чтобы сделать его темнее минимальной системной яркости. Разрешение специальных возможностей нужно только для доверенного слоя поверх экрана: приложение не читает экран, не следит за действиями и не собирает данные.</string>
+
+    <string name="tile_toggle">Затемнение</string>
+    <string name="tile_darker">Темнее</string>
+    <string name="tile_brighter">Светлее</string>
+    <string name="state_off">Выкл</string>
+
+    <string name="notif_channel">Управление затемнением</string>
+    <string name="notif_title_on">Затемнение %1$d%%</string>
+    <string name="notif_title_off">Затемнение выкл</string>
+    <string name="notif_text">Нажми — появится ползунок</string>
+    <string name="action_darker">Темнее +%1$d</string>
+    <string name="action_brighter">Светлее −%1$d</string>
+    <string name="action_on">Вкл</string>
+    <string name="action_off">Выкл</string>
+
+    <string name="popup_title_on">Затемнение %1$d%%</string>
+    <string name="popup_title_off">Затемнение выкл (%1$d%%)</string>
+
+    <string name="service_off_title">Включи сервис «Затемнитель»</string>
+    <string name="service_off_text">Рисовать тёмный слой поверх всего (строки состояния, шторки, панели навигации) Android разрешает только через сервис специальных возможностей. Затемнитель не читает экран и не собирает данные. Открой настройки, найди «Затемнитель» в разделе «Установленные приложения» / «Скачанные сервисы» и включи его.</string>
+    <string name="open_accessibility">Открыть специальные возможности</string>
+    <string name="notif_permission_hint">Разреши уведомления, чтобы управлять затемнением из шторки.</string>
+    <string name="allow_notifications">Разрешить уведомления</string>
+
+    <string name="section_dimming">Затемнение</string>
+    <string name="switch_dimming">Затемнять экран</string>
+    <string name="strength">Сила: %1$d%%</string>
+    <string name="show_slider">Показать плавающий ползунок</string>
+
+    <string name="section_settings">Настройки</string>
+    <string name="max_level">Максимальная сила: %1$d%%</string>
+    <string name="max_level_hint">Предохранитель: выше ~80% экран почти не видно и трудно вернуть обратно.</string>
+    <string name="step">Шаг кнопок и плиток: %1$d%%</string>
+    <string name="popup_timeout">Прятать ползунок через: %1$d с</string>
+
+    <string name="section_tiles">Плитки быстрых настроек</string>
+    <string name="tiles_hint">Опусти быстрые настройки, нажми «Изменить» и добавь «Затемнение», «Темнее» и «Светлее». Долгое нажатие на плитку открывает этот экран.</string>
+    <string name="about">Затемнитель %1$s · открытый код, MIT</string>
+</resources>
